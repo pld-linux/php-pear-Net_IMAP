@@ -4,7 +4,7 @@ Summary:	%{pearname} - an implementation of the IMAP protocol
 Summary(pl.UTF-8):	%{pearname} - implementacja protokołu IMAP
 Name:		php-pear-%{pearname}
 Version:	1.1.3
-Release:	1
+Release:	2
 License:	PHP 2.02
 Group:		Development/Languages/PHP
 Source0:	http://pear.php.net/get/%{pearname}-%{version}.tgz
